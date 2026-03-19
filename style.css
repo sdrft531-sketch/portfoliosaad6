@@ -1,0 +1,516 @@
+/* ---------- BODY ---------- */
+body {
+  background: #0f172a;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  cursor: default;
+}
+
+/* ---------- NAVBAR ---------- */
+.custom-nav {
+  background: #020617;
+  padding: 20px 60px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- ICON LINKS ---------- */
+.icon-link {
+  width: auto;
+  min-width: 80px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 50px;
+  position: relative;
+  color: white !important;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+/* ---------- ICON ---------- */
+.icon {
+  font-size: 32px;
+  transition: 0.3s transform 0.3s;
+}
+
+/* ---------- TEXT ---------- */
+.text {
+  position: absolute;
+  opacity: 0;
+  font-size: 20px;
+  line-height: 60px;
+  transform: translateY(0);
+  transition:
+    0.3s,
+    transform 0.3s;
+  white-space: nowrap;
+}
+
+/* ---------- HOVER EFFECT ICONS ---------- */
+.icon-link:hover {
+  background: white;
+}
+
+.icon-link:hover .icon {
+  opacity: 0;
+  transform: scale(0.7);
+  color: #020617;
+}
+
+.icon-link:hover .text {
+  opacity: 1;
+  transform: scale(1);
+  color: #020617;
+}
+
+/* ---------- NAME SAAD ---------- */
+.light-button button.bt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  outline: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 20px;
+}
+
+.light-button button.bt .button-holder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+/* ---------- HOME SECTION ---------- */
+.home-section {
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-section .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 400px; /* مسافة بين النص والصورة */
+}
+
+/* ---------- LEFT TEXT ---------- */
+.home-text {
+  max-width: 600px;
+}
+
+.home-intro {
+  font-size: 80px; /* نفس حجم الاسم */
+  font-weight: bold;
+  color: #cbd5e1; /* لون مختلف */
+  margin: 0;
+  margin-bottom: 5px; /* مسافة بين I’m والاسم */
+}
+
+.home-name {
+  font-size: 80px;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 0;
+  margin-bottom: 30px; /* مسافة بين الاسم والجملة */
+}
+
+.home-title {
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 30px; /* مسافة بين الجملة والزرارين */
+  color: #ffffff;
+}
+
+/* ---------- HOME BUTTONS ---------- */
+.home-buttons .btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+  margin-top: 30px;
+}
+
+.home-buttons .btn-primary:hover {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.home-buttons .btn-outline-light:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border-color: #38bdf8;
+}
+
+/* ---------- RIGHT IMAGE ---------- */
+
+/* .card {
+  margin-left: 200px;
+  position: relative;
+  width: 900px;
+  height: 700px;
+  border-color: aqua;
+  border-radius: 50%;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  object-fit: cover;
+  opacity: 1;
+  max-width: 500px;
+  transition: opacity 0.6s ease-in-out;
+} */
+
+.card-img {
+  box-shadow: 20px 8px 30px rgba(0, 0, 0, 0.5);
+  width: 500px; /* حجم الكارد الأصلي */
+  height: 500px; /* حجم الكارد الأصلي */
+  border-radius: 50%; /* الشكل المستدير */
+  border: aqua 2px;
+  object-fit: cover; /* الصورة تغطي بالكامل */
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.FOOTER {
+  background-color: #020617;
+  width: 100%;
+  height: 90px;
+  color: #cbd5e1;
+}
+.FOOTER .FOOTER_NAME {
+  color: #38bdf8;
+  font-size: 30px;
+}
+.FOOTER p {
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px 0 20px 0;
+  font-size: 20px;
+}
+.skills-section {
+  background: #0f172a;
+  padding: 80px 0;
+  position: relative;
+}
+
+/* عنوان السكشن */
+.skills-section h2 {
+  color: #38bdf8;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* الكروسيل */
+.skills-carousel {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* الكارد */
+.skill-card {
+  width: 340px;
+  height: 340px;
+  background: #020617;
+  border-radius: 20px;
+  text-align: center;
+  padding: 40px 20px;
+
+  border-radius: 50%;
+  position: absolute;
+  top: 10%;
+  left: 34%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: 0.5s;
+  box-shadow: 20px 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* الكارد الظاهر */
+.skill-card.active {
+  opacity: 1;
+}
+
+/* صورة المهارة */
+.skill-card img {
+  margin-top: 20px;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 25px;
+  border-radius: 20px 0 20px 0;
+}
+
+/* اسم المهارة */
+.skill-card p {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  margin-top: 20px;
+}
+
+/* تأثير الهوفر */
+.skill-card:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: #38bdf8;
+  color: #020617;
+}
+
+/* أزرار السهم */
+.carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #38bdf8;
+  border: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #020617;
+  z-index: 10;
+  transition: 0.3s;
+}
+
+.carousel-nav:hover {
+  background: #020617;
+  color: #38bdf8;
+  border: 2px solid #38bdf8;
+}
+
+/* السهم الشمال */
+.left-nav {
+  left: 40px;
+}
+
+/* السهم اليمين */
+.right-nav {
+  right: 40px;
+}
+/* About Section */
+.about-section {
+  padding: 5rem 0;
+  background-color: transparent; /* خلي الخلفية زي ما هي */
+}
+
+.about-section h2 {
+  color: #38bdf8;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+  text-align: left;
+}
+
+.about-section p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+.about-section img {
+  max-height: 400px;
+  width: auto;
+  border-radius: 50%;
+  box-shadow: 20px 8px 30px rgba(0, 0, 0, 0.5); /* اختياري لو حابب الصورة تبقى مش مربعة */
+}
+/* Flex row */
+.projects-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1%;
+  padding: 50px;
+
+  /* مسافة بين الكروت */
+}
+
+/* الكارد */
+.project-card {
+  position: relative;
+  /* width: 100%; */
+  height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    z-index 0.3s ease;
+  box-shadow: 20px 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: none;
+}
+
+.project-card .project-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Hover: الكارد يكبر */
+.project-card:hover {
+  transform: scale(1.1);
+  z-index: 10;
+}
+
+/* ضباب على باقي الكروت */
+.projects-row:hover .project-card:not(:hover) {
+  filter: blur(3px);
+  opacity: 0.6;
+}
+/* Section الخلفية */
+.contact-section {
+  background-color: #0f172a; /* خلفية غامقة */
+  color: #fff;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* الفورم */
+.contact-form .form-control {
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  background-color: #1e293b; /* input غامق */
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Placeholder أبيض فاتح */
+.contact-form .form-control::placeholder {
+  color: #cbd5e1;
+}
+
+/* Focus على input */
+.contact-form .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.5); /* glow أزرق فاتح */
+  outline: none;
+}
+
+/* زرار Send Message */
+.contact-form .btn-primary {
+  background-color: #38bdf8;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Hover للزرار */
+.contact-form .btn-primary:hover {
+  background-color: #0ea5e9;
+  transform: scale(1.05);
+}
+
+.footer-section {
+  background-color: #0f172a;
+  display: flex;
+  color: #fff;
+  font-size: 1.1rem; /* كبرنا حجم الكلام شوية */
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem; /* كبرنا حجم التابات شوية */
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #38bdf8;
+}
+
+.footer-icon {
+  color: #fff;
+  font-size: 1.6rem; /* كبرنا حجم الايقونات */
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.footer-icon:hover {
+  color: #38bdf8;
+  transform: scale(1.3); /* تكبير خفيف عند hover */
+}
+
+@media (max-width: 767px) {
+  .footer-section .row {
+    text-align: center;
+  }
+  .footer-section .d-flex.justify-content-start,
+  .footer-section .d-flex.justify-content-end {
+    justify-content: center !important;
+    margin-bottom: 0.5rem;
+  }
+  .skill-card {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+  }
+}
+.footer-section span {
+  font-size: 20px;
+  color: #0ea5e9;
+}
+#scrollTopBtn {
+  position: fixed; /* ثابت في الركن الأسفل يمين */
+  bottom: 20px;
+  right: 20px;
+  background-color: #38bdf8;
+  color: #fff;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none; /* مخفي افتراضياً */
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  font-size: 1.3rem;
+}
+
+#scrollTopBtn:hover {
+  background-color: #0ea5e9;
+  transform: scale(1.2);
+}
